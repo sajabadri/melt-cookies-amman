@@ -1,4 +1,4 @@
-[![Melt Cookies Amman — responsive bakery storefront](banner.png)](https://melt-cookies-amman.netlify.app/)
+[![Melt Cookies Amman — responsive bakery storefront](banner.jpg)](https://melt-cookies-amman.netlify.app/)
 
 # Melt Cookies Amman
 

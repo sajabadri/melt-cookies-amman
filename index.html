@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Melt. | Small-batch cookies in Amman</title><meta name="description" content="Explore six chunky cookies and put together a WhatsApp pickup order."><link rel="stylesheet" href="style.css"></head><body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg"><symbol id="bag" viewBox="0 0 24 24"><path d="M4 7h16l1 14H3zM8 10V6a4 4 0 0 1 8 0v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+<div class="sun">
+<header><a class="logo" href="#">melt.</a><nav><a href="#shop">Shop cookies</a><a href="#faq">FAQs</a></nav><button id="cart"><svg width="21" height="21"><use href="#bag"/></svg> Cart <b id="count">0</b></button></header>
+<main class="hero">
+<div class="copy"><div class="eyebrow"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="#ae411e"><path d="M12 0C13.6 8.4 15.6 10.4 24 12C15.6 13.6 13.6 15.6 12 24C10.4 15.6 8.4 13.6 0 12C8.4 10.4 10.4 8.4 12 0Z"/></svg> Small-batch cookies · Amman</div>
+<h1>Big cookies.<br>Big<span>ger melts.<svg viewBox="0 0 320 26" preserveAspectRatio="none"><path d="M6 20Q125 -2 313 12Q170 7 10 25Z" fill="#bb4b22"/></svg></span></h1>
+<p>Golden edges, gooey centers, and more chocolate than we probably need.</p><a class="btn" href="#shop">Shop cookies</a></div>
+<div class="visual"><img fetchpriority="high" src="hero.webp" alt="A golden cookie pulled apart with melted chocolate stretching between the halves">
+<svg class="stamp" viewBox="0 0 120 120" aria-label="Freshly baked daily"><defs><path id="circle" d="M60 60m-40 0a40 40 0 1 1 80 0a40 40 0 1 1 -80 0"/></defs><circle cx="60" cy="60" r="55" fill="#ffb9c5" stroke="#ffb9c5" stroke-width="9" stroke-dasharray="1 12.27" stroke-linecap="round"/><text font-size="12.5" font-weight="800" letter-spacing="1.75" fill="currentColor"><textPath href="#circle" textLength="250">FRESHLY BAKED ✦ DAILY ✦ </textPath></text><g stroke="currentColor" stroke-linecap="round" stroke-width="4" fill="none"><path d="M39 75Q60 82 81 75M46 66c-8-10 9-12 1-21M60 66c-9-11 10-15 1-27M74 66c-8-10 9-12 1-21"/></g></svg></div></main>
+<svg class="wave" preserveAspectRatio="none" viewBox="0 0 1440 52"><path fill="#fff9ee" d="M0 26Q90 -12 180 26T360 26T540 26T720 26T900 26T1080 26T1260 26T1440 26V52H0Z"/></svg></div>
+<section id="shop"><h2 class="reveal">Pick your favorites</h2><div id="grid"></div></section>
+<section id="faq" class="reveal"><h2>Good to know</h2>
+<details><summary>How do I order?</summary><p>Add your favorites to the cart, then choose WhatsApp. Review the message, select the shop and send. Your pickup is confirmed when the shop replies.</p></details>
+<details><summary>Can I mix flavors?</summary><p>Yes. Pick any combination and adjust the quantities in your cart before sending your order.</p></details>
+<details><summary>Where do I pick up my cookies?</summary><p>Pickup is in Amman. Confirm your time and the exact location with the bakery on WhatsApp before heading over.</p></details>
+<details><summary>What about allergies?</summary><p>Our menu includes dairy, eggs, wheat, soy and nuts. Ask about ingredients and cross-contact before ordering if you have an allergy.</p></details></section>
+<footer><a class="logo" href="#">melt.</a><span>Amman, Jordan · Demo storefront</span><a href="#shop">Shop cookies</a></footer>
+<dialog id="drawer" aria-labelledby="cartTitle"><div class="top"><h3 id="cartTitle">Your cart</h3><button id="close" aria-label="Close cart">×</button></div><div id="items"></div><div id="checkout"><label for="note">Pickup time or special requests</label><textarea id="note" maxlength="350" placeholder="e.g. Tomorrow at 4 pm"></textarea><div class="top">Subtotal <strong id="total"></strong></div><a id="wa" class="btn" target="_blank" rel="noopener">Order on WhatsApp</a><small>Choose the bakery’s chat and tap Send to request pickup.</small></div></dialog>
+<div id="toast" role="status"></div><script type="module" src="app.js"></script></body></html>
